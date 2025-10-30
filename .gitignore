@@ -1,0 +1,27 @@
+# Unity .gitignore padrão
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+Packages/com.unity.collab-proxy/
+
+# IDEs
+.vscode/
+.gradle/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.svd
+
+# Sistema
+.DS_Store
+Thumbs.db
